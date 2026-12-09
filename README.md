@@ -14,6 +14,8 @@ resolvers += MavenRepository("HMRC-open-artefacts-maven2", "https://open.artefac
 libraryDependencies += "uk.gov.hmrc" %% "mdc" % "x.x.x"
 ```
 
+See the [CHANGELOG](CHANGELOG.md) for release notes and compatibility information.
+
 ## How to use
 
 See [Logback docs](https://logback.qos.ch/manual/mdc.html) for an explanation of Mapped Diagnostic Context (MDC).
